@@ -1,11 +1,11 @@
-# Weekly Report 2026-12-18
+# Weekly Report 2026-12-25
 - Repo: Awesome Autonomous Driving
-- New: 38 | Total: 4005 | Stars: 3,014,013
+- New: 32 | Total: 4016 | Stars: 3,016,851
 - Link: https://github.com/lllray/awesome-autonomous-drivin
 
 ## Top 5 Trending
-1. [commaai/openpilot](https://github.com/commaai/openpilot) +1251⭐ — openpilot is an operating system for robotics. Currently, it upgrades the driver
-2. [PostHog/posthog](https://github.com/PostHog/posthog) +137⭐ — :hedgehog: PostHog is the leading platform for building self-driving products. O
+1. [commaai/openpilot](https://github.com/commaai/openpilot) +1162⭐ — openpilot is an operating system for robotics. Currently, it upgrades the driver
+2. [PostHog/posthog](https://github.com/PostHog/posthog) +139⭐ — :hedgehog: PostHog is the leading platform for building self-driving products. O
 3. [agno-agi/agno](https://github.com/agno-agi/agno) +113⭐ — The self-driving agent platform
-4. [baidu-baige/LoongForge](https://github.com/baidu-baige/LoongForge) +64⭐ — A modular, scalable, and highly efficient training framework for language, multi
-5. [datawhalechina/dive-into-embodied-ai](https://github.com/datawhalechina/dive-into-embodied-ai) +57⭐ — 从零到一搭建一台具身智能机器人:深入强化学习、World-Model、VLA 等智能决策方法的工程落地,贯穿仿真环境、控制器、运动规划、感知系统等技能树模块,并
+4. [galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups](https://github.com/galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups) +71⭐ — Embodied AI research index for VLA, WAM, UAVs, robot arms and dexterous hands. P
+5. [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos) +70⭐ — NVIDIA Cosmos is an open platform of world models, datasets, and tools that enab

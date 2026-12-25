@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-25",
+  "total_skills": 4016,
+  "total_stars": 3016851,
+  "new_today": 11,
+  "top_gainers": [
+    {
+      "name": "commaai/openpilot",
+      "stars": 66788,
+      "delta": 1162,
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+    },
+    {
+      "name": "PostHog/posthog",
+      "stars": 41765,
+      "delta": 139,
+      "url": "https://github.com/PostHog/posthog",
+      "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP."
+    },
+    {
+      "name": "agno-agi/agno",
+      "stars": 43079,
+      "delta": 113,
+      "url": "https://github.com/agno-agi/agno",
+      "description": "The self-driving agent platform"
+    },
+    {
+      "name": "galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups",
+      "stars": 150,
+      "delta": 71,
+      "url": "https://github.com/galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups",
+      "description": "Embodied AI research index for VLA, WAM, UAVs, robot arms and dexterous hands. Papers, labs, models and datasets. · 具身智能研究索引，涵盖 VLA、WAM、无人机、机械臂和灵巧手的论文、团队、模型与数据。"
+    },
+    {
+      "name": "NVIDIA/cosmos",
+      "stars": 12710,
+      "delta": 70,
+      "url": "https://github.com/NVIDIA/cosmos",
+      "description": "NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more."
+    },
+    {
+      "name": "Andrea010725/Skydive-CoDriver",
+      "stars": 71,
+      "delta": 61,
+      "url": "https://github.com/Andrea010725/Skydive-CoDriver",
+      "description": "Exploring full-duplex streaming AI (Skydive paradigm) for real-time autonomous co-driving on CARLA UE 5.8 + Qwen2.5-VL-7B"
+    },
+    {
+      "name": "AtsushiSakai/PythonRobotics",
+      "stars": 31190,
+      "delta": 54,
+      "url": "https://github.com/AtsushiSakai/PythonRobotics",
+      "description": "Python sample codes and textbook for robotics algorithms."
+    },
+    {
+      "name": "carla-simulator/carla",
+      "stars": 14898,
+      "delta": 49,
+      "url": "https://github.com/carla-simulator/carla",
+      "description": "Open-source simulator for autonomous driving research."
+    },
+    {
+      "name": "niconielsen32/open-reality-view",
+      "stars": 267,
+      "delta": 42,
+      "url": "https://github.com/niconielsen32/open-reality-view",
+      "description": "Research replica of a surround-camera 'reality view': a causal, streaming 3D world rendered from a free virtual camera. Non-commercial research use."
+    },
+    {
+      "name": "datawhalechina/dive-into-embodied-ai",
+      "stars": 1133,
+      "delta": 40,
+      "url": "https://github.com/datawhalechina/dive-into-embodied-ai",
+      "description": "从零到一搭建一台具身智能机器人:深入强化学习、World-Model、VLA 等智能决策方法的工程落地,贯穿仿真环境、控制器、运动规划、感知系统等技能树模块,并在真实项目中跑通\"决策—控制—感知\"完整链路。"
+    },
+    {
+      "name": "ob-f/OpenBot",
+      "stars": 3991,
+      "delta": 37,
+      "url": "https://github.com/ob-f/OpenBot",
+      "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation."
+    },
+    {
+      "name": "baidu-baige/LoongForge",
+      "stars": 1156,
+      "delta": 37,
+      "url": "https://github.com/baidu-baige/LoongForge",
+      "description": "A modular, scalable, and highly efficient training framework for language, multimodal, and embodied models."
+    },
+    {
+      "name": "ShisatoYano/AutonomousVehicleControlBeginnersGuide",
+      "stars": 2024,
+      "delta": 35,
+      "url": "https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide",
+      "description": "Python sample codes and documents about Autonomous vehicle control algorithm. This project can be used as a technical guide book to study the algorithms and the software architectures for beginners."
+    },
+    {
+      "name": "OpenHUTB/hutb",
+      "stars": 881,
+      "delta": 30,
+      "url": "https://github.com/OpenHUTB/hutb",
+      "description": "人车模拟器"
+    },
+    {
+      "name": "DravenALG/awesome-rua-vla-wam",
+      "stars": 1129,
+      "delta": 25,
+      "url": "https://github.com/DravenALG/awesome-rua-vla-wam",
+      "description": "A curated list of research on Robot-Use Agents (RUAs), Vision-Language-Action Models (VLAs), World Action Models (WAMs), and related approaches."
+    },
+    {
+      "name": "microsoft/AirSim",
+      "stars": 18709,
+      "delta": 23,
+      "url": "https://github.com/microsoft/AirSim",
+      "description": "Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research"
+    },
+    {
+      "name": "Stevee87/Tactical-Radar-System-ESP32-P4-elcrow-Display",
+      "stars": 339,
+      "delta": 21,
+      "url": "https://github.com/Stevee87/Tactical-Radar-System-ESP32-P4-elcrow-Display",
+      "description": "Tactical LiDAR + 24GHz mmWave radar sensor fusion on ESP32-P4 — 360° room mapping, proximity detection and cyberpunk HUD display."
+    },
+    {
+      "name": "FluxVLA/FluxDAgger",
+      "stars": 55,
+      "delta": 21,
+      "url": "https://github.com/FluxVLA/FluxDAgger",
+      "description": "A model-decoupled DAgger pipeline for dual-arm robotic manipulation — human-in-the-loop data collection compatible with arbitrary VLA and reward models."
+    },
+    {
+      "name": "autowarefoundation/autoware",
+      "stars": 12347,
+      "delta": 20,
+      "url": "https://github.com/autowarefoundation/autoware",
+      "description": "Autoware - the world's leading open-source software project for autonomous driving"
+    },
+    {
+      "name": "happyhj/waymo-perception-studio",
+      "stars": 38,
+      "delta": 16,
+      "url": "https://github.com/happyhj/waymo-perception-studio",
+      "description": "Waymo Open Dataset on browser visualization tool"
+    },
+    {
+      "name": "NVlabs/alpamayo2-edge",
+      "stars": 160,
+      "delta": 15,
+      "url": "https://github.com/NVlabs/alpamayo2-edge",
+      "description": "NVIDIA Alpamayo 2 Edge is a 2B-parameter in-vehicle reasoning vision-language-action model using adaptive reasoning to generate trajectories and causal explanations for fine-tuning and efficient deployment."
+    },
+    {
+      "name": "tdelowar17-tech/coregold-usdt-vcc-catarc-lingang-automotive-outbound-connected-vehicle-ai-guide",
+      "stars": 90,
+      "delta": 15,
+      "url": "https://github.com/tdelowar17-tech/coregold-usdt-vcc-catarc-lingang-automotive-outbound-connected-vehicle-ai-guide",
+      "description": "On December 9, 2026, CATARC launched the Automotive Outbound Service Platform in Shanghai Lingang to accelerate global connected-vehicle ecosystems—see how mobility software teams and overseas operations manage cloud, mapping, and travel spend with CoreGold."
+    },
+    {
+      "name": "emqx/emqx",
+      "stars": 17032,
+      "delta": 14,
+      "url": "https://github.com/emqx/emqx",
+      "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles"
+    },
+    {
+      "name": "sunnypilot/sunnypilot",
+      "stars": 2245,
+      "delta": 14,
+      "url": "https://github.com/sunnypilot/sunnypilot",
+      "description": "sunnypilot is an open source driver assistance system. sunnypilot offers the user a unique driving experience for over 350 supported car makes and models with modified behaviors of driving assist engagements. sunnypilot complies with the safety policy from comma.ai's openpilot as accurately as possible."
+    },
+    {
+      "name": "FastCrest/reflex-vla",
+      "stars": 57,
+      "delta": 12,
+      "url": "https://github.com/FastCrest/reflex-vla",
+      "description": "Deploy any VLA model to any edge GPU with one command. Verified cos=+1.0 ONNX parity. Open source."
+    },
+    {
+      "name": "ApolloAuto/apollo",
+      "stars": 26961,
+      "delta": 11,
+      "url": "https://github.com/ApolloAuto/apollo",
+      "description": "An open autonomous driving platform"
+    },
+    {
+      "name": "eclipse-sumo/sumo",
+      "stars": 4342,
+      "delta": 11,
+      "url": "https://github.com/eclipse-sumo/sumo",
+      "description": "Eclipse SUMO is an open source, highly portable, microscopic and continuous traffic simulation package designed to handle large networks. It allows for intermodal simulation including pedestrians and comes with a large set of tools for scenario creation."
+    },
+    {
+      "name": "KylonAI/self-driving-seo",
+      "stars": 103,
+      "delta": 11,
+      "url": "https://github.com/KylonAI/self-driving-seo",
+      "description": "An open-source SEO loop run by AI agents: Find, Draft, You publish, Watch. Packaged as Skills, scripts, and Automation templates for Kylon, Claude Code, or Codex."
+    },
+    {
+      "name": "brunocpf/spritekiln",
+      "stars": 84,
+      "delta": 11,
+      "url": "https://github.com/brunocpf/spritekiln",
+      "description": "Free, local 2D game-art generation for ComfyUI: pixel & HD sprites, rotations, animations, spritesheets, tilesets, rig parts and normal maps."
+    },
+    {
+      "name": "sirwinstontea/MOTIQ",
+      "stars": 51,
+      "delta": 11,
+      "url": "https://github.com/sirwinstontea/MOTIQ",
+      "description": "An intelligent robot control system that turns natural language commands and video demonstrations into executable, reusable robot skills. Powered by Grok Voice and vision, it enables robots to understand tasks, plan actions, execute them through a safety-gated controller, visually verify results, and learn new skills by demonstration."
+    },
+    {
+      "name": "OpenDriveLab/UniAD",
+      "stars": 4857,
+      "delta": 10,
+      "url": "https://github.com/OpenDriveLab/UniAD",
+      "description": "[CVPR 2023 Best Paper Award] Planning-oriented Autonomous Driving"
+    },
+    {
+      "name": "AmberSahdev/Open-Interface",
+      "stars": 2768,
+      "delta": 10,
+      "url": "https://github.com/AmberSahdev/Open-Interface",
+      "description": "Control Any Computer Using LLMs."
+    },
+    {
+      "name": "InternRobotics/InternNav",
+      "stars": 1188,
+      "delta": 10,
+      "url": "https://github.com/InternRobotics/InternNav",
+      "description": "InternRobotics' open platform for building generalized navigation foundation models."
+    },
+    {
+      "name": "StarPilotHQ/StarPilot",
+      "stars": 207,
+      "delta": 10,
+      "url": "https://github.com/StarPilotHQ/StarPilot",
+      "description": "A customizable fork of openpilot focused on vehicle tuning, responsive performance, and creative, community driven features."
+    },
+    {
+      "name": "RadixRootMind/RadixQuantVLA",
+      "stars": 176,
+      "delta": 10,
+      "url": "https://github.com/RadixRootMind/RadixQuantVLA",
+      "description": "RadixQuantVLA is a unified, Lego-like framework for post-training quantization, benchmarking, and deployment   preparation of Vision-Language-Action models, integrating QuantVLA, Omega-QVLA, OpenVLA, UniVLA, StarVLA, GR00T, and   Pi0.5 routes with standardized launchers and validation on LIBERO benchmarks."
+    },
+    {
+      "name": "open-h/data-collection",
+      "stars": 82,
+      "delta": 10,
+      "url": "https://github.com/open-h/data-collection",
+      "description": "Open-H-Embodiment is a community‑driven dataset initiative building the open, shared foundation needed to train and evaluate a generalist Vision‑Language‑Action (VLA) model for healthcare robotics"
+    },
+    {
+      "name": "autorope/donkeycar",
+      "stars": 3565,
+      "delta": 9,
+      "url": "https://github.com/autorope/donkeycar",
+      "description": "Open source hardware and software platform to build a small scale self driving car."
+    },
+    {
+      "name": "ginwind/VLA-JEPA",
+      "stars": 652,
+      "delta": 9,
+      "url": "https://github.com/ginwind/VLA-JEPA",
+      "description": "VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model"
+    },
+    {
+      "name": "ros-claw/rosclaw",
+      "stars": 81,
+      "delta": 9,
+      "url": "https://github.com/ros-claw/rosclaw",
+      "description": "The \"AUTOSAR + Android\" for Embodied AI. An OS-level framework bridging LLMs with high-frequency ROS/VLA control, enabling \"Write Once, Embody Anywhere\" robotics and autonomous data flywheels."
+    },
+    {
+      "name": "DravenALG/awesome-vla",
+      "stars": 70,
+      "delta": 9,
+      "url": "https://github.com/DravenALG/awesome-vla",
+      "description": "A Curated List of Vision-Language-Action (VLA) Research"
+    },
+    {
+      "name": "NVlabs/alpamayo",
+      "stars": 2103,
+      "delta": 8,
+      "url": "https://github.com/NVlabs/alpamayo",
+      "description": "NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning."
+    },
+    {
+      "name": "autowarefoundation/autoware_vision_pilot",
+      "stars": 595,
+      "delta": 8,
+      "url": "https://github.com/autowarefoundation/autoware_vision_pilot",
+      "description": "Free self-driving car stack - fully open-source ADAS and autonomous driving system"
+    },
+    {
+      "name": "VinRobotics/vla.cpp",
+      "stars": 299,
+      "delta": 8,
+      "url": "https://github.com/VinRobotics/vla.cpp",
+      "description": "A unified inference runtime for VLA models."
+    },
+    {
+      "name": "autowarefoundation/auto_e2e",
+      "stars": 257,
+      "delta": 8,
+      "url": "https://github.com/autowarefoundation/auto_e2e",
+      "description": "An open-source End-to-End AI model for self driving"
+    },
+    {
+      "name": "Ly0n/awesome-robotic-tooling",
+      "stars": 3956,
+      "delta": 7,
+      "url": "https://github.com/Ly0n/awesome-robotic-tooling",
+      "description": "Tooling for professional robotic development in C++ and Python with a touch of ROS, autonomous driving and aerospace."
+    },
+    {
+      "name": "autonomousvision/navsim",
+      "stars": 1173,
+      "delta": 7,
+      "url": "https://github.com/autonomousvision/navsim",
+      "description": "[CoRL '25] Pseudo-Simulation for Autonomous Driving; [NeurIPS '24] NAVSIM: Data-Driven Non-Reactive Autonomous Vehicle Simulation and Benchmarking"
+    },
+    {
+      "name": "rsasaki0109/lidar_slam",
+      "stars": 1083,
+      "delta": 7,
+      "url": "https://github.com/rsasaki0109/lidar_slam",
+      "description": "3D LiDAR SLAM for pointcloud-map authoring, benchmarking, and Autoware-compatible map workflows."
+    },
+    {
+      "name": "DravenALG/awesome-vla-wam",
+      "stars": 1075,
+      "delta": 7,
+      "url": "https://github.com/DravenALG/awesome-vla-wam",
+      "description": "A Curated List of Vision-Language-Action (VLA) and World Action Models (WAM) Research and Beyond"
+    },
+    {
+      "name": "EmbodiedMind/VLA-Diffusion-Policy-Robotics",
+      "stars": 787,
+      "delta": 7,
+      "url": "https://github.com/EmbodiedMind/VLA-Diffusion-Policy-Robotics",
+      "description": "Awesome collection of resources and papers on Diffusion Models for Robotic Manipulation."
+    },
+    {
+      "name": "H-EmbodVis/TurboVLA",
+      "stars": 743,
+      "delta": 7,
+      "url": "https://github.com/H-EmbodVis/TurboVLA",
+      "description": "TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM"
+    }
+  ]
+}
